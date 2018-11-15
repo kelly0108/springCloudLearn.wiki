@@ -1,1 +1,1 @@
-Welcome to the springCloudLearn wiki!
+[Zuul的高可用](http://example.net/)
