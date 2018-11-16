@@ -12,4 +12,14 @@ Zuul高可用可分为两种方式：
 如下图，Zuul客户端请求发送到负载均衡器，负载均衡器将请求转发到其代理的其中一个Zuul节点。这样，就可以实现Zuul的高可用。
 ![ZUUL1](https://raw.githubusercontent.com/wiki/kelly0108/springCloudLearn/zuul-f5.png)
 
+3. Zuul集群之上，再建一个顶层的zuul用于下层zuul的负载均衡。如下面这种方式：
+
+第一台专门做eureka server注册中心，端口8761
+
+第二台运行service-client1:8762、service-client2:8764、service-zuul:8751
+
+第三台运行service-client1:8763、service-client2::8765、service-zuul:8752
+
+第四台专门做顶层负载均衡，端口8750
+
 
